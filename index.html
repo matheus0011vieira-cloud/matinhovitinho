@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praticando</title>
+    <link rel="stylesheet" href="style.css">
+</head>    
+
+<body>
+    <header>
+        <span>MySite</span>
+        <p><strong>Praticando</strong></p>
+    </header>
+
+    <main>
+        <section>
+            <h1>Bem-vindo ao meu site!</h1>
+            <p>Este é um site de exemplo para praticar HTML e CSS.</p>
+        </section>
+
+        <section>
+            <h2>Múltipla escolha</h2>
+            <p>Qual dos 3 joga contra o próprio time?</p>
+            <form>
+                <input type="radio" value="sim" name="resposta" id="s">
+                <label for="s">P. Diddy</label><br>
+
+                <input type="radio" value="não" name="resposta" id="n">
+                <label for="n">Kanye West</label><br>
+
+                <input type="radio" value="talvez" name="resposta" id="t">
+                <label for="t">Michael B. Jordan</label><br>
+            </form>
+            
+        </section>
+
+        <section>
+            <h2>Pergunta</h2>
+            <p>Existe bolo de uva?</p>
+            <form>
+                <input type="text" name="ptxt" id="pergunta-texto">
+            </form>
+        </section>
+
+        <section>
+            <h2>Sim ou não? 🤨</h2>
+            <p>Neymar já traiu?</p>
+            <form>
+ <input type="checkbox" value="Sim" name="Sim" id="Sim">
+                <label for="Sim">Sim</label><br>
+
+                <input type="checkbox" value="Não" name="Não" id="Não">
+                <label for="Não">Não</label><br>
+
+            </form>
+            <p id="mensagem" style="color: red; font-weight: bold;"></p>
+        </section>
+<script>
+    
+    const checkboxSim = document.getElementById('Sim');
+    const checkboxNao = document.getElementById('Não');
+    const mensagem = document.getElementById('mensagem');
+
+   
+    checkboxSim.addEventListener('change', function() {
+      if (this.checked) {
+        mensagem.textContent = 'Voçê é 🏳️‍🌈🌈?';
+        checkboxNao.checked = false; 
+      } else {
+        mensagem.textContent = '';
+      }
+    });
+
+   
+    checkboxNao.addEventListener('change', function() {
+      if (this.checked) {
+        mensagem.textContent = 'Aí sim delicía!!! 😉';
+        checkboxSim.checked = false; 
+      } else {
+        mensagem.textContent = '';
+      }
+    });
+  </script>
+
+</body>
+</html>
+        <section>
+            <h2>Teste básico pra ver se tá esperto</h2>
+            <p>Comprei um ovo, se eu cozinho é meu? 👀</p>
+            <form>
+                <input type="checkbox" value="sin" name="sin" id="sin">
+                <label for="sin">SIM</label><br>
+
+                <input type="checkbox" value="obvio" name="obvio" id="obvio">
+                <label for="obvio">ÓBVIO</label><br>
+
+                <input type="checkbox" value="no" name="no" id="no">
+                <label for="no">NÃO</label><br>
+
+                <input type="checkbox" value="nun" name="nun" id="nun">
+                <label for="nun">NUNCA</label><br>
+            </form>
+             <p id="mensager" style="color: rgb(255, 0, 0); font-weight: bold;"></p>
+        </section>
+        <script>
+    
+    const checkboxsin = document.getElementById('sin');
+    const checkboxobvio = document.getElementById('obvio');
+    const checkboxno = document.getElementById('no');
+    const checkboxnun = document.getElementById('nun');
+    const mensager = document.getElementById('mensager');
+
+   
+    checkboxsin.addEventListener('change', function() {
+      if (this.checked) {
+        mensager.textContent = 'Facíl assim? 😝';
+        checkboxno.checked = false; 
+      } else {
+        mensager.textContent = '';
+      }
+    });
+
+ checkboxobvio.addEventListener('change', function() {
+      if (this.checked) {
+        mensager.textContent = 'Aí sim! 😉';
+        checkboxno.checked = false; 
+      } else {
+        mensager.textContent = '';
+      }
+    });
+
+checkboxno.addEventListener('change', function() {
+      if (this.checked) {
+        mensager.textContent = 'Tá perdendo viu 😔';
+        checkboxsin.checked = false; 
+      } else {
+        mensager.textContent = '';
+      }
+    });
+    
+
+   
+    checkboxnun.addEventListener('change', function() {
+      if (this.checked) {
+        mensager.textContent = 'Nunca diga nunca 😏';
+        checkboxno.checked = false; 
+      } else {
+        mensager.textContent = '';
+      }
+    });
+  </script>
+
+
+        <section>
+            <h2>Quem é melhor?</h2>
+            <form>
+                <select name="melhor" id="melhor-select">
+                    <option value="none">Selecione</option>
+                    <option value="Neymar">Neymar</option>
+                    <option value="Cr7">Cristiano Ronaldo</option>
+                    <option value="Messi">Messi</option>
+                </select>
+            </form>
+        </section>
+
+        <section>
+            <details>
+                <summary>Todo conhecimento é pouco</summary>
+                <p>Aqui estão algumas informações adicionais que você pode querer saber:</p>
+                <nav>
+                    <ol>
+                        <li><a href="https://youtu.be/Fhy-5CtVkiM?si=f2K3rx9P_Z6MXBL3" target="_blank">HTML</a></li>
+                        <li><a href="https://youtu.be/Z7mnxUI4u00?si=5TLKfVH-B4vH-Zhy" target="_blank">JavaScript</a></li>
+                        <li><a href="https://youtu.be/AB35iSr1YyA?si=xEKuglgCmNtRhCh3" target="_blank">CSS</a></li>
+                        <li><a href="https://youtu.be/3J1xBL7zJXg?si=s1OuNFS_tZma4K3P" target="_blank">Python</a></li>
+                    </ol>
+                </nav>
+            </details>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Site para praticar CSS</p>
+    </footer>
+</body>
+</html>
